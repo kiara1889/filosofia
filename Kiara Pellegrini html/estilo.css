@@ -1,0 +1,83 @@
+/*reset general*/
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(109, 109, 109);
+    color: rgb(8, 8, 8);
+}
+header{
+    text-align: center;
+    background-color: rgb(63, 63, 63);
+    color: aliceblue;
+    padding: 30px;
+    font-size: 20px;
+}
+.item img{
+   
+    width: 200px;   /* mismo ancho */
+  height: 200px;  /* misma altura */
+  object-fit: cover; /* evita que se deformen */
+ }
+nav a{
+    color: rgb(230, 226, 223);
+    margin: 35px;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 10px;
+}
+nav a:hover {
+    background-color: rgb(112, 111, 110);
+    transition: 0.5s;
+    padding: 25px;
+
+}
+a{
+
+    color: black;
+}
+section{
+    color: black;
+    background-color: rgb(255, 255, 255);
+    margin: 100px;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1);
+    transition: 0.5s;
+
+
+}
+section:hover{
+    padding: 60px;
+
+}
+section h1:hover{
+    background-color: rgb(107, 107, 106);
+    border-radius: 10px;
+    transition: 0.5s;
+}
+section h2:hover{
+    background-color: rgb(107, 107, 106);
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+footer{
+    text-align: center;
+    background-color: rgb(63, 63, 63);
+    padding: 30px;
+    font-size: 20px; 
+}
+p{
+    text-align: center;
+}
+h1{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+h2{
+    text-align: center;
+}
